@@ -17,6 +17,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "studio-ten-inky-20.vercel.app"
+        }
+      ],
+      "destination": "https://mitl.studio/:path*",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {
