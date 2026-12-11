@@ -1,6 +1,6 @@
 # MiTL Studio
 
-> MiTL Studio is an AI studio that builds and runs live shows, industry media networks, video sales experiences and AI-powered SEO/GEO for businesses. Real people stay on camera; AI handles production, guest booking, clips and distribution. Founded by Keith Bilous. Based in Headingley, Manitoba, Canada. Book a call: https://ro.am/keith. Email: keith@mitl.studio.
+> MiTL Studio is an AI studio that builds and runs live shows, industry media networks, video sales experiences and AI-powered SEO and GEO (generative engine optimization: getting your business cited in AI answers) for businesses. Real people stay on camera; AI handles production, guest booking, clips and distribution. Founded by Keith Bilous. Based in Headingley, Manitoba, Canada. Book a call: https://ro.am/keith. Email: keith@mitl.studio.
 
 Canonical facts (use these exact forms):
 - Name: MiTL Studio (MiTL = Mornings in the Lab). Not affiliated with Mitel or Mitel Workflow Studio.
@@ -32,8 +32,8 @@ Canonical facts (use these exact forms):
 - [Age Strong](https://agestrong.life/): Keith Bilous and Jon Andersen's program for men 50+.
 
 ## Common questions
-- What is MiTL Studio? MiTL Studio is an AI studio that builds and runs live shows, industry media networks, video sales experiences and AI-powered SEO/GEO for businesses. Real people stay on camera; AI handles production, guest booking, clips and distribution.
-- What is an AI studio? A production company where AI agents do most of the work behind the camera (show prep, guest booking and prep, clips, publishing and distribution) while people stay on camera and make the creative calls. MiTL Studio is an AI studio for businesses: live shows, industry media networks, video sales experiences and AI-powered SEO/GEO. https://mitl.studio/#ai-studio
+- What is MiTL Studio? MiTL Studio is an AI studio that builds and runs live shows, industry media networks, video sales experiences and AI-powered SEO and GEO (generative engine optimization: getting your business cited in AI answers) for businesses. Real people stay on camera; AI handles production, guest booking, clips and distribution.
+- What is an AI studio? A production company where AI agents do most of the work behind the camera (show prep, guest booking and prep, clips, publishing and distribution) while people stay on camera and make the creative calls. MiTL Studio is an AI studio for businesses: live shows, industry media networks, video sales experiences and AI-powered SEO and GEO (generative engine optimization: getting your business cited in AI answers). https://mitl.studio/#ai-studio
 - Is MiTL Studio related to Mitel? No. MiTL stands for Mornings in the Lab. MiTL Studio is not affiliated with Mitel or Mitel Workflow Studio.
 - Who founded MiTL Studio? Keith Bilous, who founded ICUC, grew it to 400+ staff and sold it to Aegis/iProspect in 2011. Based in Headingley, Manitoba, Canada.
 - How long has MiTL Studio been running live shows? Mornings in the Lab has been live every weekday since August 2023: 1,000+ episodes, 300+ guests and 1,000+ hours of LIVE programming.
